@@ -1,45 +1,46 @@
-# 👋 Hello World! I'm Yousef Essawy
-**Mid-Level Full-Stack Software Engineer focused on building scalable web applications and integrating AI-powered solutions.**
+# 👋 Hi, I'm Yousef Essawy
 
----
+**Full-stack developer in Cairo with 2+ years of experience in .NET, Angular and SQL Server.**
 
-## 🚀 Currently Working With:
-- **.NET MVC & .NET Core Web API** — Designing and building robust, scalable back-end systems
-- **Angular** — Developing complete, dynamic front-end experiences
-- **Entity Framework Core & SQL Server** — Managing data and designing optimized schemas
-- **Azure AI Foundry** — Integrating intelligent AI agents and models into real-world applications
-- **n8n** — Automating complex workflows and orchestrating service integrations
+I build web platforms from database to interface. I use AI tools to work faster, but I don't vibe code: I plan the structure, review the changes and test them the way a QA engineer would.
 
----
+## 💼 What I've worked on
+- An AI agent chat platform on Azure AI Foundry
+- An apartment rental management platform
+- The APIs and admin panel of a social platform
 
-## 🛠️ Tech Stack:
-![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=c-sharp&logoColor=white)
+## 🚀 My own projects
+
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [delivery-skills](https://github.com/YousefEssawy/delivery-skills) | Skills that help coding agents plan checks, review changes and test work the way QA will | JavaScript |
+| [claude-usage-band](https://github.com/YousefEssawy/claude-usage-band) | A band above the Claude Code prompt that shows context and plan limits | TypeScript |
+| SubTracker | Tracks subscriptions, expenses and renewals in English and Arabic | React, TypeScript, Firebase |
+| Git Float | A floating Windows 11 button that watches Git repositories and safely pulls the ones that are behind | Rust |
+| Prayer Times | Offline prayer times for Windows 11, with a desktop widget and a floating button | Rust |
+| One Dock | A dock, menu bar and app launcher for Windows 11, based on [smooth](https://github.com/fursonek/smooth) | Rust |
+| Live Lock | Live wallpapers for the Windows 11 desktop and lock screen, based on [wallpaper-kanon-pc](https://github.com/Kanon4/wallpaper-kanon-pc) | Rust |
+
+Projects without a link are private for now.
+
+## 🛠️ Tech stack
+![C#](https://img.shields.io/badge/C%23-239120?style=flat)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat)
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat&logo=microsoft-sql-server&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoft-azure&logoColor=white)
+![React](https://img.shields.io/badge/React%20%26%20React%20Native-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat&logo=firebase&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat&logo=n8n&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
----
+## ☕ Beyond code
+I run **Yousef Essawy Parfums**, my own perfume brand, with scents for men and women as well as unisex.
 
-## 🌟 About Me:
-- 2+ years of experience building full-stack enterprise web applications
-- Passionate about AI integration and building intelligent, automation-driven software
-- Currently working on **Vaios** — an AI-powered agent chat system built on Azure AI Foundry
-- Always growing in **software architecture**, **AI integration**, and **full-stack best practices**
+[![Yousef Essawy Parfums](https://img.shields.io/badge/Yousef%20Essawy%20Parfums-Visit%20store-black?style=flat)](https://lumiere.wuiltstore.com/en)
 
----
-
-## ☕ Beyond Code:
-When I'm not coding, I run **Yousef Essawy Parfums**, my own perfume brand, with scents for men and women as well as unisex.
-
-[![Yousef Essawy Parfums](https://img.shields.io/badge/Yousef%20Essawy%20Parfums-Visit%20Store-black?style=flat&logo=shopify&logoColor=white)](https://lumiere.wuiltstore.com/en)
-
----
-
-## 📫 Let's Connect!
+## 📫 Let's connect
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yousefessawy)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat&logo=github&logoColor=white)](https://github.com/YousefEssawy)
