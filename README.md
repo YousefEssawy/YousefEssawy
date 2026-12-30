@@ -34,9 +34,9 @@
 ---
 
 ## ☕ Beyond Code:
-When I'm not coding, I run **Lumiere Beauty** — a fragrance brand offering luxury dupe perfumes and exclusive signature creations for Men, Women, and Niche lovers.
+When I'm not coding, I run **Yousef Essawy Parfums**, my own perfume brand, with scents for men and women as well as unisex.
 
-[![Lumiere Beauty](https://img.shields.io/badge/Lumiere%20Beauty-Visit%20Store-black?style=flat&logo=shopify&logoColor=white)](https://lumiere.wuiltstore.com/en)
+[![Yousef Essawy Parfums](https://img.shields.io/badge/Yousef%20Essawy%20Parfums-Visit%20Store-black?style=flat&logo=shopify&logoColor=white)](https://lumiere.wuiltstore.com/en)
 
 ---
 
